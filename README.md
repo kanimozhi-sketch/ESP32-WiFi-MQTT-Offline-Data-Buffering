@@ -58,7 +58,9 @@ The following operations were verified:
 - `sketch.ino` – ESP32 source code.
 - `diagram.json` – Circuit connection configuration.
 - `libraries.txt` – Required Wokwi libraries.
-- `evidence/` – Screenshots of simulation and MQTT testing.
+- `MQTT_Data_Received.png` – MQTT data reception evidence.
+- `Offline_Buffering.png` – Offline data buffering evidence.
+- `Reconnection_Test.png` – WiFi and MQTT reconnection evidence.
 
 ## Simulation
 Developed and tested using the Wokwi ESP32 simulator.

@@ -63,7 +63,7 @@ The following operations were verified:
 ## Simulation
 Developed and tested using the Wokwi ESP32 simulator.
 
-**Wokwi Project Link:** [Paste your Wokwi project link here]
+**Wokwi Project Link:** https://wokwi.com/projects/484919066172668929
 
 ## Conclusion
 This project successfully demonstrates an IoT device that publishes sensor readings using MQTT and handles unreliable network connectivity through automatic reconnection and offline data buffering.
